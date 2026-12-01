@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="theme-color" content="#2563eb" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="MonSite" />
+
+  <title>Blog — MonSite</title>
+  <meta name="description" content="Articles sur le développement web, la performance et l'automatisation." />
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">MonSite<span>.</span></a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html#projets">Projets</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><button id="theme-toggle" class="theme-btn" aria-label="Changer de thème">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">Derniers articles</h1>
+    <div class="grid">
+      <a href="article.html" class="card card-link-block">
+        <time datetime="2026-11-20">20 novembre 2026</time>
+        <h3>Construire un site 100% gratuit en 2026</h3>
+        <p>Stack Astro + Cloudflare Pages : le guide complet pour un site pro sans budget.</p>
+      </a>
+      <a href="article.html" class="card card-link-block">
+        <time datetime="2026-11-10">10 novembre 2026</time>
+        <h3>Automatiser sa publication sur les réseaux</h3>
+        <p>Un seul script pour diffuser votre contenu sur toutes les plateformes.</p>
+      </a>
+      <a href="article.html" class="card card-link-block">
+        <time datetime="2026-10-28">28 octobre 2026</time>
+        <h3>Les Content Collections d'Astro</h3>
+        <p>Gérer son blog en Markdown avec validation de schéma par Zod.</p>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> MonSite.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

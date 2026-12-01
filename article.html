@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="theme-color" content="#2563eb" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="MonSite" />
+
+  <title>Construire un site 100% gratuit — MonSite</title>
+  <meta name="description" content="Stack Astro + Cloudflare Pages : le guide complet." />
+  <meta property="og:title" content="Construire un site 100% gratuit en 2026" />
+  <meta property="og:description" content="Stack Astro + Cloudflare Pages : le guide complet." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://votre-domaine.com/article.html" />
+  <meta property="og:image" content="https://votre-domaine.com/icon-512.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">MonSite<span>.</span></a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html#projets">Projets</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><button id="theme-toggle" class="theme-btn" aria-label="Changer de thème">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container article">
+    <a href="blog.html" class="back-link">← Retour au blog</a>
+    <article>
+      <header>
+        <time datetime="2026-11-20">20 novembre 2026</time>
+        <h1>Construire un site 100% gratuit en 2026</h1>
+        <p class="lead">Le guide complet pour lancer un site professionnel sans dépenser un centime.</p>
+      </header>
+
+      <p>Voici le contenu de votre article. Vous pouvez écrire en <strong>Markdown</strong> converti en HTML, ou directement en HTML sémantique.</p>
+      <h2>1. Choisir son hébergement</h2>
+      <p>Cloudflare Pages, Netlify, Vercel, GitHub Pages… tous proposent des plans gratuits très généreux.</p>
+      <h2>2. Publier partout</h2>
+      <p>Utilisez les boutons de partage ci-dessous pour diffuser cet article en un clic.</p>
+    </article>
+
+    <section class="share-section">
+      <h2>Partager cet article</h2>
+      <div class="share-buttons" data-share>
+        <button class="share-btn" data-network="x">𝕏 X</button>
+        <button class="share-btn" data-network="facebook">Facebook</button>
+        <button class="share-btn" data-network="linkedin">LinkedIn</button>
+        <button class="share-btn" data-network="whatsapp">WhatsApp</button>
+        <button class="share-btn" data-network="telegram">Telegram</button>
+        <button class="share-btn share-native" data-network="native">📤 Plus…</button>
+      </div>
+      <p class="share-feedback" id="share-feedback" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> MonSite.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

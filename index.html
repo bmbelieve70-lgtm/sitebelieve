@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="theme-color" content="#2563eb" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="MonSite" />
+
+  <title>MonSite — Développeur & Créateur de contenu</title>
+  <meta name="description" content="Portfolio, blog et projets. Un espace professionnel, rapide et accessible partout." />
+  <meta property="og:title" content="MonSite — Développeur & Créateur de contenu" />
+  <meta property="og:description" content="Portfolio, blog et projets." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://votre-domaine.com/" />
+  <meta property="og:image" content="https://votre-domaine.com/icon-512.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">MonSite<span>.</span></a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html#projets">Projets</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><button id="theme-toggle" class="theme-btn" aria-label="Changer de thème">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <p class="eyebrow">Développeur • Créateur • Formateur</p>
+      <h1>Je construis des expériences web <span class="gradient">rapides et utiles</span>.</h1>
+      <p class="lead">
+        Bienvenue sur mon espace professionnel. J'y partage mes projets, mes articles
+        et mes réflexions sur le développement et la tech.
+      </p>
+      <div class="cta-group">
+        <a href="blog.html" class="btn btn-primary">Lire le blog</a>
+        <a href="#contact" class="btn btn-ghost">Me contacter</a>
+      </div>
+    </section>
+
+    <section id="projets" class="container section">
+      <h2 class="section-title">Projets récents</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-icon">🚀</div>
+          <h3>Projet Alpha</h3>
+          <p>Application web performante construite avec Astro et Tailwind.</p>
+          <a href="#" class="card-link">Voir →</a>
+        </article>
+        <article class="card">
+          <div class="card-icon">📱</div>
+          <h3>Projet Beta</h3>
+          <p>PWA mobile-first avec mode hors-ligne et notifications.</p>
+          <a href="#" class="card-link">Voir →</a>
+        </article>
+        <article class="card">
+          <div class="card-icon">⚙️</div>
+          <h3>Projet Gamma</h3>
+          <p>API REST + dashboard d'administration en temps réel.</p>
+          <a href="#" class="card-link">Voir →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2 class="section-title">Travaillons ensemble</h2>
+      <form class="contact-form" name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact" />
+        <div class="form-row">
+          <label>Nom<input type="text" name="name" required placeholder="Votre nom" autocomplete="name" /></label>
+          <label>Email<input type="email" name="email" required placeholder="vous@email.com" autocomplete="email" inputmode="email" /></label>
+        </div>
+        <label>Message<textarea name="message" rows="5" required placeholder="Votre message…"></textarea></label>
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> MonSite. Tous droits réservés.</p>
+      <div class="socials">
+        <a href="https://x.com/" target="_blank" rel="noopener">X</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
