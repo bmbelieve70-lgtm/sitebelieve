@@ -1,4 +1,4 @@
-/* ============================================
+ /* ============================================
    VARIABLES
    ============================================ */
 :root {
@@ -326,6 +326,138 @@ input, textarea, select {
 .back-link { display: inline-block; margin-bottom: 1.5rem; font-size: .9rem; }
 
 /* ============================================
+   À PROPOS
+   ============================================ */
+.about-page { padding-top: 3.5rem; }
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr);
+  align-items: center;
+  gap: 3rem;
+  padding-bottom: 3.5rem;
+}
+.about-copy h1 {
+  max-width: 700px;
+  margin-bottom: 1.25rem;
+  font-size: 2.5rem;
+  line-height: 1.1;
+}
+.about-copy p:not(.eyebrow) {
+  max-width: 620px;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+.about-mark {
+  display: grid;
+  align-content: space-between;
+  min-height: 250px;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.about-mark-label {
+  color: var(--muted);
+  font-family: "Courier New", monospace;
+  font-size: .85rem;
+}
+.about-mark-code {
+  color: var(--brand);
+  font-family: "Courier New", monospace;
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.5;
+}
+.about-mark-note { color: var(--muted); font-size: .9rem; }
+.about-social {
+  padding: 2.5rem 0 1rem;
+  border-top: 1px solid var(--border);
+}
+.about-social-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.about-social-heading h2 { font-size: 1.65rem; }
+.about-social-heading p { max-width: 430px; color: var(--muted); font-size: .9rem; }
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: .75rem;
+}
+.social-card {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  min-height: 84px;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  transition: border-color .2s, transform .2s;
+}
+.social-card:hover {
+  border-color: var(--brand);
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+.social-mark {
+  display: grid;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--brand);
+  font-size: .85rem;
+  font-weight: 800;
+}
+.social-card strong, .social-card small { display: block; }
+.social-card small { margin-top: .15rem; color: var(--muted); font-size: .8rem; }
+.touch-device .social-card:hover { transform: none; }
+
+/* ============================================
+   COMPTE
+   ============================================ */
+.account-page { max-width: 900px; padding-top: 3.5rem; }
+.account-heading { max-width: 620px; margin: 0 auto 2rem; text-align: center; }
+.account-heading h1 { margin-bottom: .65rem; font-size: 2rem; line-height: 1.2; }
+.account-heading p { color: var(--muted); }
+.account-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.account-panel {
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.account-panel h2 { margin-bottom: 1rem; font-size: 1.2rem; }
+.account-form { display: flex; flex-direction: column; gap: .9rem; }
+.account-form label { display: flex; flex-direction: column; gap: .35rem; font-size: .9rem; font-weight: 500; }
+.account-form input {
+  width: 100%;
+  min-height: 46px;
+  padding: .65rem .8rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+.account-form input:focus { outline: 2px solid var(--brand); outline-offset: 1px; }
+.account-message, .account-error { margin-bottom: 1rem; padding: .8rem 1rem; border-radius: 6px; }
+.account-message { border: 1px solid #86efac; background: #f0fdf4; color: #166534; }
+.account-error { border: 1px solid #fca5a5; background: #fef2f2; color: #991b1b; }
+[data-theme="dark"] .account-message { border-color: #166534; background: #052e16; color: #bbf7d0; }
+[data-theme="dark"] .account-error { border-color: #991b1b; background: #450a0a; color: #fecaca; }
+.account-welcome { max-width: 580px; margin: 0 auto; text-align: center; }
+.account-welcome p { margin-bottom: 1rem; color: var(--muted); }
+
+/* ============================================
    PARTAGE
    ============================================ */
 .share-section {
@@ -424,6 +556,12 @@ input, textarea, select {
   }
   .form-row { grid-template-columns: 1fr; }
   .hero { padding-top: 3rem; }
+  .about-intro { grid-template-columns: 1fr; gap: 1.5rem; }
+  .about-copy h1 { font-size: 2rem; }
+  .about-mark { min-height: 210px; }
+  .about-social-heading { align-items: start; flex-direction: column; }
+  .account-layout { grid-template-columns: 1fr; }
+  .account-panel { padding: 1.25rem; }
 }
 
 /* Petits mobiles */
